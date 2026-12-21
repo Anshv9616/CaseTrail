@@ -140,7 +140,7 @@ def build_case_tools(
                 "status": "NOT_CONFIGURED",
                 "query": cleaned,
                 "passages": [],
-                "message": "Local policy search index will be connected on Day 4.",
+                "message": "Policy search is not configured for this tool.",
             }
         passages = policy_search_fn(cleaned)
         return {

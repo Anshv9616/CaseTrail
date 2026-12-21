@@ -1,1 +1,1 @@
-"""CaseTrail defensive sign-in investigation simulator."""
+"""CaseTrail — Agentic AI Security Investigation Platform for simulated alerts."""

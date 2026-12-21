@@ -10,10 +10,10 @@ SHORTCUT_MINUTES = (0, 2, 6, 12)
 
 
 def main() -> None:
-    st.set_page_config(page_title="CaseTrail Investigation Console", layout="wide")
-    st.title("CaseTrail — Sign-In Investigation Console")
+    st.set_page_config(page_title="CaseTrail — Agentic AI Security Investigation Platform", layout="wide")
+    st.title("CaseTrail — Agentic AI Security Investigation Platform")
     st.caption(
-        "SYNTHETIC DATA ONLY · Defensive analyst training simulator · Human reviewer decides"
+        "Synthetic alerts only · Evidence and policy citations · Human review required"
     )
 
     health, health_err = api_get("/health")

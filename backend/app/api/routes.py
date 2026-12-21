@@ -30,8 +30,12 @@ def create_app(service: CaseTrailService | None = None) -> FastAPI:
                 active.close()
 
     api = FastAPI(
-        title="CaseTrail API",
-        description="Local defensive sign-in investigation simulator (synthetic data only).",
+        title="CaseTrail — Agentic AI Security Investigation Platform",
+        description=(
+            "Replay simulated sign-in alerts, run stateful LangGraph investigations, "
+            "and review reports with evidence and policy citations. A human analyst "
+            "makes the final decision. All cases use synthetic data."
+        ),
         version="1.0.0",
         lifespan=lifespan,
     )

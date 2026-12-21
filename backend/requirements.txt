@@ -12,5 +12,5 @@ httpx>=0.27,<1.0
 streamlit>=1.40,<2.0
 
 # Optional external integrations (NEVER required for the local demo):
-# Day 5 (Groq planner & summary):   langchain-groq
+# Groq planner and report generation: langchain-groq
 # Cohere + PostgreSQL: install requirements-pgvector.txt separately.
