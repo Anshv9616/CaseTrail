@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "PRIOR-2025-11",
+    "closed_at": "2025-12-10T16:30:00Z",
+    "title": "Closed bulk archive transfer with manager approval",
+    "summary": "Managed laptop signed in from a new location with 2 failed attempts; a matching approved helpdesk ticket existed before 140 files were downloaded.",
+    "signals": {
+      "new_location": true,
+      "failed_attempts": 2,
+      "managed_device": true,
+      "approval_status": "APPROVED",
+      "downloaded_files": 140
+    },
+    "resolution_note": "Closed by analyst as authorized project transfer after verifying ticket."
+  },
+  {
+    "case_id": "PRIOR-2025-12",
+    "closed_at": "2025-12-20T14:00:00Z",
+    "title": "Closed denied transfer investigation",
+    "summary": "Managed device downloaded 115 files shortly after a matching helpdesk transfer request was explicitly declined.",
+    "signals": {
+      "new_location": true,
+      "failed_attempts": 1,
+      "managed_device": true,
+      "approval_status": "DENIED",
+      "downloaded_files": 115
+    },
+    "resolution_note": "Closed by analyst after escalating for follow-up review."
+  }
+]

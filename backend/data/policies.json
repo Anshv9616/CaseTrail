@@ -1,0 +1,44 @@
+[
+  {
+    "policy_id": "P1",
+    "version": "1.0",
+    "effective_date": "2025-01-01T00:00:00Z",
+    "title": "Repeated Failed Sign-In Attempts",
+    "text": "Escalate immediately when identity logs show 5 or more failed sign-in attempts in the session window. Repeated authentication failures may indicate credential guessing or brute force activity. A transfer approval ticket in helpdesk never cancels or overrides P1 escalation."
+  },
+  {
+    "policy_id": "P2",
+    "version": "1.0",
+    "effective_date": "2025-01-01T00:00:00Z",
+    "title": "New Location on Unmanaged Device",
+    "text": "Escalate immediately when a sign-in comes from a new location and endpoint telemetry confirms the device is unmanaged (managed_device is false). Unmanaged devices lack baseline security controls. A helpdesk transfer approval never cancels P2 escalation."
+  },
+  {
+    "policy_id": "P3",
+    "version": "1.0",
+    "effective_date": "2025-01-01T00:00:00Z",
+    "title": "Large Download Without Approval",
+    "text": "Escalate when storage logs show 100 or more downloaded files and a matching helpdesk transfer ticket explicitly records approved=false (denied or absent-on-record). A missing helpdesk event is UNKNOWN, never false, and must not trigger P3."
+  },
+  {
+    "policy_id": "P3",
+    "version": "2.0",
+    "effective_date": "2026-06-01T00:00:00Z",
+    "title": "Large Download Without Approval (Future Revision)",
+    "text": "FUTURE_VERSION_V2: Effective June 2026, lower large download review threshold to 50 files when helpdesk approval is explicitly denied. This revision must never be visible before its effective date."
+  },
+  {
+    "policy_id": "P4",
+    "version": "1.0",
+    "effective_date": "2025-01-01T00:00:00Z",
+    "title": "Incomplete Observation Window or Missing Evidence",
+    "text": "Wait when no escalation rule matched and the observation window is under 12 minutes. At or after minute 12, keep waiting if storage activity is missing, if device status is missing for a new location, or if helpdesk approval is unknown for a download of 100 or more files."
+  },
+  {
+    "policy_id": "P5",
+    "version": "1.0",
+    "effective_date": "2025-01-01T00:00:00Z",
+    "title": "Routine Activity Within Policy",
+    "text": "Recommend routine review only when P1, P2, P3, and P4 do not apply: complete required evidence is present at or after minute 12, no brute-force or unmanaged device signal fired, and any large transfer of 100 or more files has a matching approved=true helpdesk ticket."
+  }
+]

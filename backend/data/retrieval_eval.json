@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Q01",
+    "query": "five failed sign-in attempts brute force credential guessing",
+    "expected_policy_id": "P1"
+  },
+  {
+    "id": "Q02",
+    "query": "does helpdesk approval cancel repeated authentication failures",
+    "expected_policy_id": "P1"
+  },
+  {
+    "id": "Q03",
+    "query": "new location sign-in on unmanaged device endpoint telemetry",
+    "expected_policy_id": "P2"
+  },
+  {
+    "id": "Q04",
+    "query": "device lacks baseline security controls unmanaged",
+    "expected_policy_id": "P2"
+  },
+  {
+    "id": "Q05",
+    "query": "100 downloaded files explicitly denied approved false",
+    "expected_policy_id": "P3"
+  },
+  {
+    "id": "Q06",
+    "query": "large transfer absent-on-record helpdesk denial",
+    "expected_policy_id": "P3"
+  },
+  {
+    "id": "Q07",
+    "query": "missing approval record unknown under 12 minutes wait",
+    "expected_policy_id": "P4"
+  },
+  {
+    "id": "Q08",
+    "query": "incomplete observation window missing storage activity",
+    "expected_policy_id": "P4"
+  },
+  {
+    "id": "Q09",
+    "query": "approved true large transfer routine review",
+    "expected_policy_id": "P5"
+  },
+  {
+    "id": "Q10",
+    "query": "all required evidence complete no escalation signal fired",
+    "expected_policy_id": "P5"
+  }
+]

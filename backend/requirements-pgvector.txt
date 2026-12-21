@@ -1,0 +1,3 @@
+# Cohere v2 uses the HTTPX client from requirements.txt.
+# The vector extension is installed on the PostgreSQL server.
+psycopg[binary]>=3.2,<4

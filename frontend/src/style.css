@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", sans-serif;
+}
+@layer base {
+  body {
+    @apply bg-[#f5f7fb] text-[#15213a] antialiased;
+  }
+  h1 {
+    @apply text-[26px] sm:text-[30px] tracking-[-.04em] font-bold;
+  }
+  h2 {
+    @apply text-lg font-semibold tracking-tight;
+  }
+  button,
+  select,
+  summary {
+    cursor: pointer;
+  }
+  button {
+    transition:
+      color 0.16s,
+      background 0.16s;
+  }
+  button:disabled {
+    cursor: wait;
+    opacity: 0.6;
+  }
+  button:focus-visible,
+  summary:focus-visible,
+  select:focus-visible,
+  .case-choice:focus-within {
+    outline: 3px solid #93bcff;
+    outline-offset: 3px;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  dialog p {
+    @apply text-sm text-slate-600 leading-relaxed;
+  }
+  dialog label {
+    @apply block text-sm font-semibold;
+  }
+  dialog select,
+  textarea {
+    @apply block w-full border border-slate-300 text-sm rounded-lg p-3 mt-2 font-normal;
+  }
+  pre,
+  p,
+  details,
+  section {
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  input[type="range"]:focus-visible + .knob {
+    outline: 2px solid white;
+    outline-offset: 5px;
+  }
+}
+@layer components {
+  .wrap {
+    width: min(1200px, 92%);
+    margin: auto;
+  }
+  .nav-tab {
+    @apply inline-flex items-center gap-2 text-sm font-medium text-slate-500 border-b-[3px] border-transparent h-12 sm:h-[72px] pt-[3px] hover:text-blue-700;
+  }
+  .nav-tab[aria-current] {
+    @apply text-blue-700 border-blue-600;
+  }
+  .muted-tag {
+    @apply text-xs font-medium tracking-normal py-1 px-2 rounded-md bg-slate-100 text-slate-600 inline-flex gap-1.5 items-center;
+  }
+  h1 + .muted-tag {
+    @apply bg-[#e9eef6] text-slate-600;
+  }
+  .primary,
+  .case-choice {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-[10px] h-11 px-5 text-[14px] font-semibold whitespace-nowrap shadow-sm;
+  }
+  .primary {
+    @apply bg-[#2359db] text-white hover:bg-blue-800;
+  }
+  .case-choice {
+    @apply relative bg-white border border-slate-200 px-4 w-44 max-sm:flex-1 min-w-0;
+  }
+  .timeline {
+    background: linear-gradient(115deg, #101e39, #102955 60%, #0b1a36);
+    box-shadow: 0 3px 6px #1a335512;
+  }
+  .timeline:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      ellipse at 60% -40%,
+      #176ee766,
+      transparent 65%
+    );
+  }
+  .card {
+    @apply rounded-2xl bg-white border border-[#dfe5ef] overflow-hidden;
+    box-shadow: 0 2px 5px #13294105;
+  }
+  .section-title {
+    @apply flex items-center gap-2.5 border-b border-[#e8edf4] px-5 sm:px-6 min-h-[64px] font-semibold text-[17px] tracking-[-.025em];
+  }
+  .section-title > svg {
+    @apply size-5 text-slate-500;
+  }
+  .eyebrow {
+    @apply font-semibold text-[11px] uppercase tracking-[.08em] text-slate-500;
+  }
+  .count {
+    @apply rounded-full bg-blue-50 text-blue-700 h-5 min-w-5 grid place-items-center text-xs;
+  }
+}
+@media (max-width: 480px) {
+  .primary,
+  .case-choice {
+    font-size: 13px;
+    padding-inline: 11px;
+    gap: 6px;
+  }
+  .timeline h2 {
+    font-size: 14px;
+  }
+  .timeline {
+    padding-inline: 18px;
+  }
+  .timeline > div:first-of-type {
+    gap: 8px;
+  }
+}

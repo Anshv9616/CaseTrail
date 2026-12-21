@@ -1,0 +1,35 @@
+# Virtual environment
+frontend/node_modules/
+frontend/dist/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.local
+
+# Local databases, checkpoints, and logs
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+logs/
+data/*.db
+
+# Model caches
+.cache/
+huggingface/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
