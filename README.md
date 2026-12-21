@@ -80,14 +80,14 @@ py -3.12 -m venv .venv
 npm.cmd --prefix frontend ci
 ```
 
-### Terminal 1 ? FastAPI
+### Terminal 1 — FastAPI
 
 ```powershell
 Set-Location backend
 ..\.venv\Scripts\python.exe -m uvicorn app.api:app --host 127.0.0.1 --port 8000
 ```
 
-### Terminal 2 ? React
+### Terminal 2 — React
 
 ```powershell
 npm.cmd --prefix frontend run dev
@@ -104,6 +104,8 @@ Start at DEMO-B, select 2m and verify WAIT with two records. Return to 12m to se
 npm.cmd --prefix frontend test
 npm.cmd --prefix frontend run build
 ```
+
+The offline tests use simulated Groq and Cohere responses. Verify live integrations separately with your own credentials and a pgvector-enabled database if you use vector search.
 
 The build creates `frontend/dist`. To serve it locally with the same API proxy use `npm.cmd --prefix frontend run preview`. For the original Streamlit client, run `.venv\Scripts\python.exe -m streamlit run backend/ui.py --server.address 127.0.0.1` from the root.
 
@@ -186,4 +188,4 @@ uses a case ID and UTC cutoff. The standalone replay CLI can read the fixtures
 directly. New investigation packets include the exact visible events, policy assessment
 and retrieval metadata. Earlier archives without a saved snapshot use fixture replay.
 If a review write fails after checkpointing, retry the original decision and note.
-Conflicting submissions return HTTP 409. See PROGRESS.md for verification limits.
+Conflicting submissions return HTTP 409.
